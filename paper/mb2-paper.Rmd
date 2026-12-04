@@ -103,7 +103,7 @@ author:
     corresponding: no
     email: laura.franchin@unitn.it
   - name: Tess Fulcher
-    affiliation: "246"
+    affiliation: "26"
     corresponding: no
     email: mtfulcher@uchicago.edu
   - name: Alessandra Geraci
@@ -123,7 +123,7 @@ author:
     corresponding: no
     email: wiesmann@cbs.mpg.de
   - name: J. Kiley Hamlin
-    affiliation: "30"
+    affiliation: "31"
     corresponding: no
     email: Kiley.hamlin@psych.ubc.ca
   - name: Daniel Haun
@@ -159,39 +159,39 @@ author:
     corresponding: no
     email: dchyde@illinois.edu
   - name: Sagi Jaffe-Dax
-    affiliation: "40,41"
+    affiliation: "39,40"
     corresponding: no
     email: jaffedax@tauex.tau.ac.il
   - name: Krisztina V. Jakobsen
-    affiliation: "42"
+    affiliation: "41"
     corresponding: no
     email: jakobskv@jmu.edu
   - name: Grzegorz Jankiewicz
-    affiliation: "43"
+    affiliation: "42"
     corresponding: no
     email: grzegorz.jankiewicz8@gmail.com
   - name: Wiktoria Jędryczka
-    affiliation: "43"
+    affiliation: "42"
     corresponding: no
     email: wiktoria.jedryczka@uwr.edu.pl
   - name: Natalia Kartushina
-    affiliation: "44"
+    affiliation: "43"
     corresponding: no
     email: natalia.kartushina@iln.uio.no
   - name: Coral Kfir
-    affiliation: "40"
+    affiliation: "39"
     corresponding: no
     email: coralkfir@mail.tau.ac.il
   - name: Manar Khalaila
-    affiliation: "40"
+    affiliation: "39"
     corresponding: no
     email: manarkhalaily4@gmail.com
   - name: Osman S. Kingo
-    affiliation: "45"
+    affiliation: "44"
     corresponding: no
     email: osman@psy.au.dk
   - name: Mona M. Klau
-    affiliation: "46"
+    affiliation: "45"
     corresponding: no
     email: m.klau@uva.nl
   - name: Ada Koleini
@@ -199,7 +199,7 @@ author:
     corresponding: no
     email: adako@uio.no
   - name: Abhinav Kona
-    affiliation: "47"
+    affiliation: "46"
     corresponding: no
     email: ak161@rice.edu
   - name: Shannon P. Kong
@@ -207,15 +207,15 @@ author:
     corresponding: no
     email: 19062026@brookes.ac.uk
   - name: Heather L. Kosakowski
-    affiliation: "17,48"
+    affiliation: "47"
     corresponding: no
     email: heatherlkosakowski@gmail.com
   - name: Ágnes M. Ková­cs
-    affiliation: "49"
+    affiliation: "48"
     corresponding: no
     email: kovacsag@ceu.edu
   - name: Anna Krämer
-    affiliation: "13,50"
+    affiliation: "13,49"
     corresponding: no
     email: anna.kraemer@uni-goettingen.de
   - name: Judith L. Krief
@@ -223,7 +223,7 @@ author:
     corresponding: no
     email: kriefjudith@gmail.com
   - name: Peter Krøjgaard
-    affiliation: "45"
+    affiliation: "44"
     corresponding: no
     email: peter@psy.au.dk
   - name: Louisa Kulke
@@ -231,31 +231,31 @@ author:
     corresponding: no
     email: kulke@uni-bremen.de
   - name: Crystal Y. Lee
-    affiliation: "51"
+    affiliation: "50"
     corresponding: no
     email: cl40@princeton.edu
   - name: Edward W. Legg
-    affiliation: "52,53"
+    affiliation: "51,52"
     corresponding: no
     email: edward.legg@uniri.hr
   - name: Tiffany S. Leung
-    affiliation: "54"
+    affiliation: "53"
     corresponding: no
     email: tsl51@miami.edu
   - name: Casey Lew-Williams
-    affiliation: "51"
+    affiliation: "50"
     corresponding: no
     email: caseylw@princeton.edu
   - name: Yixun Li
-    affiliation: "55"
+    affiliation: "54"
     corresponding: no
     email: lyixun@eduhk.hk
   - name: Ulf Liszkowski
-    affiliation: "56"
+    affiliation: "55"
     corresponding: no
     email: ulf.liszkowski@uni-hamburg.de
   - name: Liquan Liu
-    affiliation: "57,58"
+    affiliation: "56,57"
     corresponding: no
     email: liquan.liu@uts.edu.au
   - name: Yiyu Liu
@@ -263,7 +263,7 @@ author:
     corresponding: no
     email: yiyuliu2@illinois.edu
   - name: Kelly Ma
-    affiliation: "59"
+    affiliation: "58"
     corresponding: no
     email: zhiyue.ma@mail.utoronto.ca
   - name: Alexander Mackiel
@@ -271,15 +271,15 @@ author:
     corresponding: no
     email: amackiel@uchicago.edu
   - name: Madhavilatha Maganti
-    affiliation: "60,61"
+    affiliation: "59,60"
     corresponding: no
     email: madhavilatha.maganti@krea.edu.in
   - name: Kyle Mahowald
-    affiliation: "62"
+    affiliation: "61"
     corresponding: no
     email: mahowald@utexas.edu
   - name: Milena Marx
-    affiliation: "63"
+    affiliation: "62"
     corresponding: no
     email: milena.marx@psychologie.uni-heidelberg.de
   - name: Olivier Mascaro
@@ -287,11 +287,11 @@ author:
     corresponding: no
     email: olivier.mascaro@gmail.com
   - name: Magda Matetovici
-    affiliation: "64"
+    affiliation: "45,63"
     corresponding: no
     email: magda.matetovici@mpi.nl
   - name: Marlena Mayer
-    affiliation: "56"
+    affiliation: "55"
     corresponding: no
     email: marlena.mayer@uni-hamburg.de
   - name: Julien Mayor
@@ -299,7 +299,7 @@ author:
     corresponding: no
     email: julien.mayor@psykologi.uio.no
   - name: Marek Meristo
-    affiliation: "65"
+    affiliation: "64"
     corresponding: no
     email: marek.meristo@psy.gu.se
   - name: Marlene Meyer
@@ -307,15 +307,15 @@ author:
     corresponding: no
     email: marlene.meyer@donders.ru.nl
   - name: Michal Misiak
-    affiliation: "43,66"
+    affiliation: "42,65"
     corresponding: no
     email: michal.misiak@uwr.edu.pl
   - name: David Moreau
-    affiliation: "67"
+    affiliation: "66"
     corresponding: no
     email: d.moreau@auckland.ac.nz
   - name: Hay Mar Myat Kyaw
-    affiliation: "55"
+    affiliation: "54"
     corresponding: no
     email: mhaymar@eduhk.hk
   - name: Andreea A. Nistor
@@ -323,15 +323,15 @@ author:
     corresponding: no
     email: alexandranistorr@outlook.com
   - name: Linda S. Oña
-    affiliation: "68,69"
+    affiliation: "67,68"
     corresponding: no
     email: ona@mpib-berlin.mpg.de
   - name: Josef Perner
-    affiliation: "50"
+    affiliation: "49"
     corresponding: no
     email: josef.perner@plus.ac.at
   - name: Stefanie Peykarjou
-    affiliation: "63,70"
+    affiliation: "62,69"
     corresponding: no
     email: stefanie.peykarjou@charlotte-fresenius-uni.de
   - name: Que Anh Pham
@@ -343,7 +343,7 @@ author:
     corresponding: no
     email: diane.poulindubois@concordia.ca
   - name: Lindsey J. Powell
-    affiliation: "71"
+    affiliation: "70"
     corresponding: no
     email: ljpowell@ucsd.edu
   - name: Julia C. Prein
@@ -351,7 +351,7 @@ author:
     corresponding: no
     email: julia.prein@leuphana.de
   - name: Beate Priewasser
-    affiliation: "72"
+    affiliation: "71"
     corresponding: no
     email: beate.priewasser@pmu.ac.at
   - name: Marina Proft
@@ -367,23 +367,23 @@ author:
     corresponding: no
     email: galraz@gmail.com
   - name: Peter J. Reschke
-    affiliation: "73"
+    affiliation: "72"
     corresponding: no
     email: peter_reschke@byu.edu
   - name: Josephine Ross
-    affiliation: "74"
+    affiliation: "73"
     corresponding: no
     email: juross@dundee.ac.uk
   - name: Audun Rosslund
-    affiliation: "36,75"
+    affiliation: "36,74"
     corresponding: no
     email: audunrosslund@gmail.com
   - name: Katrin Rothmaler
-    affiliation: "76"
+    affiliation: "75"
     corresponding: no
     email: katrin.rothmaler@uni-leipzig.de
   - name: Petra Šarić
-    affiliation: "52"
+    affiliation: "51,86"
     corresponding: no
     email: ppetrasaric@gmail.com
   - name: Rebecca Saxe
@@ -391,11 +391,11 @@ author:
     corresponding: no
     email: Saxe@mit.edu
   - name: Karola Schlegelmilch
-    affiliation: "68,69"
+    affiliation: "67,68"
     corresponding: no
     email: Karola.schlegelmilch@uni-leipzig.de
   - name: Dana Schneider
-    affiliation: "77"
+    affiliation: "76"
     corresponding: no
     email: msdanaschneider@gmail.com
   - name: Melanie S. Schreiner
@@ -407,27 +407,27 @@ author:
     corresponding: no
     email: verena.schuhmann1@gmail.com
   - name: Lidia Scifo
-    affiliation: "78"
+    affiliation: "77"
     corresponding: no
     email: l.scifo@lumsa.it
   - name: Lital Shapiro
-    affiliation: "40"
+    affiliation: "39"
     corresponding: no
     email: litalshapiro@gmail.com
   - name: Elizabeth A. Simpson
-    affiliation: "54"
+    affiliation: "53"
     corresponding: no
     email: simpsone@miami.edu
   - name: Lauren Smith
-    affiliation: "71"
+    affiliation: "70"
     corresponding: no
     email: l7smith@ucsd.edu
   - name: Trine Sonne
-    affiliation: "45"
+    affiliation: "44"
     corresponding: no
     email: trines@psy.au.dk
   - name: Piotr Sorokowski
-    affiliation: "43"
+    affiliation: "42"
     corresponding: no
     email: piotr.sorokowski@uwr.edu.pl
   - name: Victoria Southgate
@@ -439,11 +439,11 @@ author:
     corresponding: no
     email: adrian.steffan@hotmail.de
   - name: Yanjie Su
-    affiliation: "79"
+    affiliation: "78"
     corresponding: no
     email: yjsu@pku.edu.cn
   - name: Jessica Sullivan
-    affiliation: "80"
+    affiliation: "79"
     corresponding: no
     email: jesslynnsullivan@gmail.com
   - name: Luca Surian
@@ -455,7 +455,7 @@ author:
     corresponding: no
     email: tanawm@stanford.edu
   - name: Anna-Lena Tebbe
-    affiliation: "76,81"
+    affiliation: "80"
     corresponding: no
     email: tebbe@cbs.mpg.de
   - name: Angeline Sin Mei Tsui
@@ -463,15 +463,15 @@ author:
     corresponding: no
     email: angelinetsui@gmail.com
   - name: Ingmar Visser
-    affiliation: "46"
+    affiliation: "45"
     corresponding: no
     email: i.visser@uva.nl
   - name: Yanwei Wang
-    affiliation: "79"
+    affiliation: "78"
     corresponding: no
     email: ywwang@stu.pku.edu.cn
   - name: Annie E. Wertz
-    affiliation: "69,82"
+    affiliation: "68,81"
     corresponding: no
     email: wertz@ucsb.edu
   - name: Gert Westermann
@@ -483,11 +483,11 @@ author:
     corresponding: no
     email: woodward@uchicago.edu
   - name: Yang Wu
-    affiliation: "59"
+    affiliation: "58"
     corresponding: no
     email: yangm.wu@utoronto.ca
   - name: Yukun Yu
-    affiliation: "39"
+    affiliation: "7"
     corresponding: no
     email: yukunyu2@illinois.edu
   - name: Francis Yuen
@@ -495,7 +495,7 @@ author:
     corresponding: no
     email: francis.yuen@psych.ubc.ca
   - name: Amanda Rose Yuile
-    affiliation: "39,83"
+    affiliation: "7,82"
     corresponding: no
     email: ayuile@purdue.edu
   - name: John Zbaracki
@@ -503,11 +503,11 @@ author:
     corresponding: no
     email: john-zbaracki@uiowa.edu
   - name: Zhen Zeng
-    affiliation: "84,85"
+    affiliation: "83,84"
     corresponding: no
     email: zh.zeng2015@gmail.com
   - name: Martin Zettersten
-    affiliation: "86"
+    affiliation: "85"
     corresponding: no
     email: mzettersten@ucsd.edu
   - name: Lucie Zimmer
@@ -535,13 +535,13 @@ affiliation:
   - id: "5"
     institution: Facultad de Psicología, Universidad Autónoma de México, Mexico City, México
   - id: "6"
-    institution: School of Psychological Sciences, University of Newcastle, Australia
+    institution: Discipline of Psychological Sciences, School of Science, University of Newcastle, Newcastle, Australia
   - id: "7"
     institution: Department of Psychology, University of Illinois Urbana-Champaign, Champaign, USA
   - id: "8"
     institution: University of Calgary, Calgary, Canada
   - id: "9"
-    institution: Université Paris Cité, INCC UMR 8002, CNRS, F-75006 Paris, France
+    institution: Université Paris Cité, INCC UMR 8002, CNRS, Paris, France
   - id: "10"
     institution: Leiden Institute of Education and Child Studies, Leiden University, Leiden, The Netherlands
   - id: "11"
@@ -565,21 +565,21 @@ affiliation:
   - id: "20"
     institution: Department of Psychology, Lancaster University, Lancaster, UK
   - id: "21"
-    institution: Department of Psychological and Brain Sciences, University of Iowa, Iowa City, Iowa
+    institution: Department of Psychological and Brain Sciences, University of Iowa, Iowa City, United States
   - id: "22"
-    institution: Psychology Department, St. Francis Xavier University, Antigonish, Canada
+    institution: Department of Psychology, St. Francis Xavier University, Antigonish, Canada
   - id: "23"
     institution: Department of Developmental Psychology with Educational Psychology, University of Bremen, Bremen, Germany
   - id: "24"
-    institution: Department of Psychology, Durham University, Durham, UK
+    institution: Department of Psychology, Durham University, Durham, United Kingdom
   - id: "25"
-    institution: Department of Psychology and Cognitive Science, University of Trento, Italy
+    institution: Department of Psychology and Cognitive Science, University of Trento, Trento, Italy
   - id: "26"
-    institution: Department of Psychology, University of Chicago, Chicago, USA
+    institution: Department of Psychology, University of Chicago, Chicago, United States
   - id: "27"
-    institution: Department of Educational Sciences, University of Catania, Catania, Italia
+    institution: Department of Educational Sciences, University of Catania, Catania, Italy
   - id: "28"
-    institution: Centre for Psychological Research, Oxford Brookes University, Oxford, UK
+    institution: Centre for Psychological Research, Oxford Brookes University, Oxford, United Kingdom
   - id: "29"
     institution: Department of Liberal Arts and Sciences, University of Technology Nuremberg, Nuremberg, Germany
   - id: "30"
@@ -593,7 +593,7 @@ affiliation:
   - id: "34"
     institution: Center for the Study of Child Development, University of Haifa, Haifa, Israel
   - id: "35"
-    institution: Department of Experimental Psychology, University of Oxford, Oxford, UK
+    institution: Department of Experimental Psychology, University of Oxford, Oxford, United Kingdom
   - id: "36"
     institution: Department of Psychology, University of Oslo, Oslo, Norway
   - id: "37"
@@ -601,102 +601,102 @@ affiliation:
   - id: "38"
     institution: Donders Institute for Brain, Cognition and Behaviour, Radboud University, Nijmegen, The Netherlands
   - id: "39"
-    institution: Department of Psychology, University of Illinois Urbana-Champaign, Champaign, United States
-  - id: "40"
     institution: School of Psychological Sciences, Tel Aviv University, Tel Aviv, Israel
-  - id: "41"
+  - id: "40"
     institution: Sagol School of Neuroscience, Tel Aviv University, Tel Aviv, Israel
+  - id: "41"
+    institution: Department of Psychology, James Madison University, Harrisonburg, United States
   - id: "42"
-    institution: Department of Psychology, James Madison University, Harrisonburg, USA
-  - id: "43"
     institution: Institute of Psychology, University of Wrocław, Wrocław, Poland
-  - id: "44"
+  - id: "43"
     institution: Institute for Linguistics and Scandinavian Studies, University of Oslo, Oslo, Norway
-  - id: "45"
+  - id: "44"
     institution: Department of Psychology and Behavioural Sciences, Aarhus University, Aarhus, Denmark
-  - id: "46"
+  - id: "45"
     institution: Department of Psychology, University of Amsterdam, Amsterdam, The Netherlands
+  - id: "46"
+    institution: Department of BioSciences, Rice University, Houston, United States
   - id: "47"
-    institution: Department of BioSciences, Rice University, Houston, USA
+    institution: Department of Psychology, University of Southern California, Los Angeles, United States
   - id: "48"
-    institution: Department of Psychology, University of Southern California, Los Angeles, USA
-  - id: "49"
     institution: Department of Cognitive Science, Central European University, Vienna, Austria
-  - id: "50"
+  - id: "49"
     institution: Centre for Cognitive Neuroscience & Department of Psychology, University of Salzburg, Salzburg, Austria
+  - id: "50"
+    institution: Department of Psychology, Princeton University, Princeton, United States
   - id: "51"
-    institution: Department of Psychology, Princeton University, Princeton, USA
+    institution: Division of Cognitive Sciences, Faculty of Humanities and Social Sciences, University of Rijeka, Rijeka, Croatia
   - id: "52"
-    institution: Division of Cognitive Sciences, University of Rijeka, Rijeka, Croatia
-  - id: "53"
     institution: Centre for Mind and Behaviour, University of Rijeka, Rijeka, Croatia
+  - id: "53"
+    institution: Department of Psychology, University of Miami, Coral Gables, United States
   - id: "54"
-    institution: Department of Psychology, University of Miami, Coral Gables, USA
-  - id: "55"
     institution: Department of Early Childhood Education, The Education University of Hong Kong, Hong Kong
-  - id: "56"
+  - id: "55"
     institution: Institute of Psychology, Universität Hamburg, Hamburg, Germany
-  - id: "57"
+  - id: "56"
     institution: Graduate School of Health, University of Technology Sydney, Sydney, Australia
-  - id: "58"
+  - id: "57"
     institution: School of Psychology, Western Sydney University, Sydney, Australia
-  - id: "59"
+  - id: "58"
     institution: Department of Psychology, University of Toronto Scarborough, Toronto, Canada
-  - id: "60"
+  - id: "59"
     institution: Krea University, Psychology-Division of Sciences, School of Interwoven Arts and Sciences, Sricity, India
+  - id: "60"
+    institution: Department of Psychology, Ashoka University, NCR-Delhi, India
   - id: "61"
-    institution: Ashoka University, Department of Psychology, NCR-Delhi, India
+    institution: Department of Linguistics, The University of Texas at Austin, Austin, United States
   - id: "62"
-    institution: Department of Linguistics, The University of Texas at Austin, Austin, USA
-  - id: "63"
     institution: Institute of Psychology, Heidelberg University, Heidelberg, Germany
-  - id: "64"
+  - id: "63"
     institution: Max Planck Institute for Psycholinguistics, Nijmegen, The Netherlands
-  - id: "65"
+  - id: "64"
     institution: Department of Psychology, University of Gothenburg, Gothenburg, Sweden
+  - id: "65"
+    institution: School of Anthropology & Museum Ethnography, University of Oxford, Oxford, United Kingdom
   - id: "66"
-    institution: School of Anthropology & Museum Ethnography, University of Oxford, Oxford, UK
-  - id: "67"
     institution: School of Psychology, University of Auckland, Auckland, New Zealand
-  - id: "68"
+  - id: "67"
     institution: Institute of Biology, Department of Human Biology and Primate Cognition, Leipzig University, Leipzig, Germany
-  - id: "69"
+  - id: "68"
     institution: Max Planck Research Group Naturalistic Social Cognition, Max Planck Institute for Human Development, Berlin, Germany
-  - id: "70"
+  - id: "69"
     institution: Developmental and Pedagogical Psychology, Charlotte Fresenius Hochschule Wiesbaden, Wiesbaden, Germany
+  - id: "70"
+    institution: Department of Psychology, University of California San Diego, La Jolla, United States
   - id: "71"
-    institution: Department of Psychology, University of California San Diego, La Jolla, USA
-  - id: "72"
     institution: Institute Early Life Care, Paracelsus Medical University, Salzburg, Austria
+  - id: "72"
+    institution: School of Family Life, Brigham Young University, Provo, United States
   - id: "73"
-    institution: School of Family Life, Brigham Young University, Provo, UT, USA
+    institution: Department of Psychology, University of Dundee, Scotland, United Kingdom
   - id: "74"
-    institution: Department of Psychology, University of Dundee, Scotland, UK
-  - id: "75"
     institution: Department of Linguistics and Scandinavian Studies, University of Oslo, Oslo, Norway
-  - id: "76"
+  - id: "75"
     institution: Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany
-  - id: "77"
+  - id: "76"
     institution: Friedrich-Schiller-University Jena, Jena, Germany
+  - id: "77"
+    institution: Department of Law, Economics and Communication, LUMSA University, Palermo, Italy
   - id: "78"
-    institution: Department of Law, Economics and Communication, LUMSA University, Rome, Italy
-  - id: "79"
     institution: School of Psychological and Cognitive Sciences, Peking University, Beijing, China
+  - id: "79"
+    institution: Department of Psychology, Skidmore College, Saratoga Springs, United States
   - id: "80"
-    institution: Department of Psychology, Skidmore College, Saratoga Springs, USA
+    institution: Department of Psychology, University of Florida, Gainesville, United States
   - id: "81"
-    institution: Department of Psychology, University of Florida, Gainesville, USA
+    institution: Department of Psychological & Brain Sciences, University of California, Santa Barbara, Santa Barbara, United States
   - id: "82"
-    institution: Department of Psychological & Brain Sciences, University of California, Santa Barbara, USA
+    institution: Department of Speech, Language, and Hearing Sciences, Purdue University, West Lafayette, United States
   - id: "83"
-    institution: Department of Speech, Language, and Hearing Sciences, Purdue University, West Lafayette, USA
-  - id: "84"
     institution: Department of Linguistics and Modern Languages, The Chinese University of Hong Kong, Hong Kong SAR, China
-  - id: "85"
+  - id: "84"
     institution: MARCS Institute for Brain, Behaviour and Development, Western Sydney University, Sydney, Australia
+  - id: "85"
+    institution: Department of Cognitive Science, University of California, San Diego, La Jolla, United States
   - id: "86"
-    institution: Department of Cognitive Science, University of California, San Diego, La Jolla, USA
-    
+    institution: Department of Psychology, Faculty of Humanities and Social Sciences, University of Rijeka, Rijeka, Croatia
+
 authornote: |
  The registered Stage 1 manuscript unchanged from the point of IPA can be found on the Open Science Framework: https://osf.io/7ubkw. We have no known conflicts of interests to disclose. Data are available at the following URL: https://osf.io/jmuvd/. The analytic code necessary to reproduce the preregistered analyses presented in this paper is available at https://github.com/manybabies/mb2-analysis. The materials necessary to attempt to replicate the findings presented here are publicly accessible at the following URL:https://osf.io/pd35f/files.
  Correspondence concerning this article should be addressed to Tobias Schuwerk, Ludwig-Maximilians-Universität München, Leopoldstr. 13, 80802 München, Germany. Email: tobias.schuwerk@psy.lmu.de
@@ -708,7 +708,7 @@ authornote: |
 
 
 abstract: |
- Do toddlers and adults engage in spontaneous Theory of Mind? This multi-lab collaboration examined whether 18- to 27-month-olds’ and adults’ anticipatory looks distinguish between two basic forms of epistemic states: knowledge and ignorance. In adults [n = 703 included, 68% female], we found clear evidence that they do: they showed simple goal-based action anticipation and differentiated between knowledge and ignorance conditions. In toddlers [n = 521, 49% female], results were less conclusive. While demonstrating goal-based action anticipation, they did not differentiate between knowledge and ignorance as predicted. Future research can explore adults' sensitivity to more complex epistemic states like true/false beliefs and clarify whether toddlers' results reflect competence or performance limitations.
+ Do toddlers and adults engage in spontaneous Theory of Mind? This Registered Report examined, in a multi-lab collaboration, whether 18- to 27-month-olds’ and adults’ anticipatory looks distinguish between two basic forms of epistemic states: knowledge and ignorance. In adults (n = 703, 68% female), we found clear evidence that they do: they showed simple goal-based action anticipation and differentiated between knowledge and ignorance conditions. In toddlers (n = 521, 49% female), results were less conclusive. While demonstrating goal-based action anticipation, they did not differentiate between knowledge and ignorance as predicted. Future research can explore adults’ sensitivity to more complex epistemic states like true/false beliefs and clarify whether toddlers’ results reflect competence or performance limitations.
 
 keywords          : "anticipatory looking; spontaneous Theory of Mind; replication"
 wordcount         : "15935"
@@ -1142,11 +1142,12 @@ format_bayes_factor <- function(bf) {
 
 ## Confirmatory Analyses
 ### Approach.
-As discussed in the Methods section, we adopted a Bayesian analysis strategy so as to maximize our ability to make inferences about the presence or absence of a condition effect (i.e., our key effect of interest). In particular, we fit Bayesian mixed effects regressions using the package brms in R [@burkner2017brms]. This framework allows us to estimate key effects of interest while controlling for variability across grouping units (in our case, labs). 
-To facilitate interpretation of individual coefficients, we report means and credible intervals. For key inferences in our confirmatory analysis, we use the bridge sampling approach [@gronau2017tutorial] to compute BFs comparing different models. As the ratio of the likelihood of the observed data under two different models, BFs allow us to quantify the evidence that our data provide with respect to key comparisons. For example, by comparing models with and without condition effects, we can quantify the strength of the evidence for or against such effects. 
-Bayesian model comparisons require the specification of proper priors on the coefficients of individual models. Here, for our first look analysis, we use a set of weakly informative priors that capture the expectation that the effects that we observe (of condition and, in some cases, trial order) are modest. For coefficients, we choose a normal distribution with mean of 0 and *SD* of 2. Based on our pilot testing and the results of MB1, we assume that lab and participant-level variation will be relatively small, and so for the standard deviation of random effects (i.e., variation in effects across labs and, in the case of the familiarization trials, participants) we set a Normal prior with mean of 0 and *SD* of 0.1. We set an LKJ(2) prior on the correlation matrix in the random effect structure, a prior that is commonly used in Bayesian analyses of this type [@burkner2017brms]. Because the BF is sensitive to the choice of prior, we also ran a secondary analysis with a less informative prior: fixed effect coefficients chosen from a normal distribution with mean 0 and *SD* of 3, and random effect standard deviations drawn from a normal prior with a mean of 0 and *SD* of 0.5 (see Supplement S3). With respect to the specification of random effects, we followed the approach advocated by @barr2013random, that is, specifying the maximal random effect structure justified by our design. Since we are interested in lab-level variation, we fitted random effect coefficients for fixed effects of interest within labs (e.g., condition within lab). Further, where there were participant-level repeated measure data (e.g., familiarization trials), we fitted random effects of participants. 
-	For the proportional looking score analysis, we used a uniform prior on the intercept between -0.5 and 0.5 (corresponding to proportional looking scores between 0 and 1: the full possible range). For the priors on the fixed effect coefficients, we used a normal prior with a mean of 0 and an *SD* of 0.1. Because these regressions are in proportion space, 0.10 corresponds to a change in proportion of 10%. For the random effect priors, we used a normal distribution with mean 0 and standard deviation .05. The LKJ prior was specified as above.
-	All preregistered confirmatory models converged, with no divergent transitions, all Rhat values < 1.1, and an effective sample size greater than 20% of the total sample size.
+We adopted a Bayesian analysis strategy to maximize our ability to make inferences about the presence or absence of a condition effect (i.e., our key effect of interest). In particular, we fitted Bayesian mixed-effects regressions using the package brms in R [@burkner2017brms]. This framework allowed us to estimate key effects of interest while controlling for variability across grouping units (in our case, labs).
+To facilitate interpretation of individual coefficients, we report means and credible intervals. For key inferences in our confirmatory analyses, we used the bridge sampling approach [@gronau2017tutorial] to compute BFs comparing different models. As the ratio of the likelihood of the observed data under two different models, BFs allowed us to quantify the evidence that our data provide with respect to key comparisons. For example, by comparing models with and without condition effects, we can quantify the strength of the evidence for or against such effects.
+Bayesian model comparisons require the specification of proper priors on the coefficients of individual models. Here, for our first look analysis, we used a set of weakly informative priors that capture the expectation that the effects that we observe (of condition and, in some cases, trial order) are modest. For coefficients, we chose a normal distribution with a mean of 0 and an *SD* of 2. Based on our pilot testing and the results of MB1, we assumed that lab and participant-level variation would be relatively small, and so for the standard deviation of random effects (i.e., variation in effects across labs and, in the case of the familiarization trials, participants) we set a Normal prior with a mean of 0 and an *SD* of 0.1. We set an LKJ(2) prior on the correlation matrix in the random effect structure, a prior that is commonly used in Bayesian analyses of this type [@burkner2017brms]. Because the BF is sensitive to the choice of prior, we also ran a secondary analysis with a less informative prior: fixed effect coefficients chosen from a normal distribution with mean 0 and *SD* of 3, and random effect standard deviations drawn from a normal prior with a mean of 0 and *SD* of 0.5 (see Supplemental Material S4). With respect to the specification of random effects, we followed the approach advocated by @barr2013random, that is, specifying the maximal random effect structure justified by our design. Since we were interested in lab-level variation, we fitted random effect coefficients for fixed effects of interest within labs (e.g., condition within lab). Further, where there were participant-level repeated-measure data (e.g., familiarization trials), we fitted random effects of participants. 
+For the proportion DLS analysis, we used a uniform prior on the intercept between −0.5 and 0.5 (corresponding to proportional looking scores between 0 and 1: the full possible range). For the priors on the fixed effect coefficients, we used a normal prior with a mean of 0 and an *SD* of 0.1. Because these regressions are in proportion space, 0.10 corresponds to a change in proportion of 10%. For the random effect priors, we used a normal distribution with mean 0 and standard deviation 0.05. The LKJ prior was specified as above.
+In standard null hypothesis significance testing, a null effect leaves unanswered whether there is evidence for the null hypothesis or whether there is insufficient evidence to decide between the null and the alternative hypothesis. By using Bayesian analyses, we are able to better evaluate which of these two possibilities is true in our experiment: The BF provides a measure of our statistical confidence in the null hypothesis (i.e., no difference between experimental conditions) given the data in ways that standard null hypothesis significance testing does not. In other words, instead of merely concluding that we did not find a difference between conditions, we would be able to find no/anecdotal/moderate/strong/very strong/extreme evidence for the null hypothesis that our participants did not distinguish between knowledgeable and ignorant agents when predicting their actions [schonbrodt2018bayes]. We therefore consider this analysis an important addition to our overall analysis strategy. Of course, even if our Bayesian analyses find evidence in favor of the null, this cannot rule out the possibility that participants may well show such knowledge/ignorance differentiation with different methods, or that this ability may not be measurable with any methods available at the current time. Addressing this alternative explanation warrants follow-up experiments.
+All preregistered confirmatory models converged, with no divergent transitions, all Rhat values <1.1, and an effective sample size greater than 20% of the total sample size.
 	
 ```{r fig4, fig.cap="Proportional target looking and proportion of first looks for toddlers and adults during familiarization and test. Error bars and error bands represent 95% CIs.", fig.align="center", out.width = "6.8in"}
 include_graphics(here("paper","Figure5.png"),rel_path=FALSE)
@@ -1179,60 +1180,68 @@ papaja::apa_table(combined_brm_results_test_with_blanks,
 ```
 
 ### Familiarization Trials.
-Figure 4 shows the proportion of first looks and the proportion of target looking (non-logit transformed) for toddlers and adults plotted across familiarization trials and test trials. Our first set of analyses examined data from the four familiarization trials and asked whether participants anticipated the chaser’s reappearance at one of the tunnel exits. In our first analysis, we were interested in whether participants engaged in AL during the familiarization trials. To quantify the level of familiarization, we fitted Bayesian mixed effect models predicting target looks based on trial number (1-4) with random effects for lab and participants and random slopes for trial number for each.
+Figure 4 shows first look and proportion DLS (non-logit transformed) for toddlers and adults plotted across familiarization trials and test trials. Our first set of analyses examined data from the four familiarization trials and asked whether participants anticipated the chaser's reappearance at one of the tunnel exits. To quantify the level of familiarization, we fitted Bayesian mixed-effect models predicting target looks based on trial number (1–4) with random intercepts for lab and participants and random slopes for trial number for each. Our key question of interest was whether overall anticipation was higher than chance levels on the familiarization trial immediately before the test trials, in service of evaluating the evidence that participants were attentive and making predictive looks immediately prior to test. To evaluate this question across the four models, we coded trial number so that the last trial before the test trials (trial 4) was set to the intercept, allowing the model intercept to encode an estimate of the proportion of correct anticipation immediately before test.
 In R formula notation (which we adopt here because of its relative concision compared with standard mathematical notation), our base model was as follows:
-$measure \sim 1 + trial\_number +  (trial\_number | lab) + (trial\_number | participant).$
-We fitted a total of four instances of this model, one for each age group (toddlers vs. adults) and dependent measure (proportion looking score vs. first look). First look models were fitted using Bernoulli family with a logit link function. The proportion looking score models were Gaussian and the dependent variable was centered by subtracting 0.5, such that 0 corresponded to chance-level performance.
-	Our key question of interest was whether overall anticipation was higher than chance levels on the familiarization trial immediately before the test trials, in service of evaluating the evidence that participants were attentive and making predictive looks immediately prior to test. To evaluate this question across the four models, we coded trial number so that the last trial before the test trials (trial 4) was set to the intercept, allowing the model intercept to encode an estimate of the proportion of correct anticipation immediately before test. We then fitted a simpler model for comparison
-$measure \sim 0 + trial\_number +  (trial\_number | lab) + (trial\_number | participant),$
-which included no intercept term. We then computed the BF comparing this model to the full model. This BF quantified the evidence for an anticipation effect for each group and measure.
+$measure \sim 1 + trial\_number + (1 + trial\_number | lab) + (1 + trial\_number | participant).$
+We fitted a total of four instances of this model, one for each age group (toddlers vs. adults) and dependent measure (first look vs. proportion DLS). First look models were fitted using the Bernoulli family with a logit link function. The proportion DLS models were Gaussian, and the dependent variable was centered by subtracting 0.5, such that 0 corresponded to chance-level performance.
+We then fitted a simpler model for comparison:
+$measure \sim 0 + trial\_number + (1 + trial\_number | lab) + (1 + trial\_number | participant),$
+which included no intercept term. We then computed the BF comparing this simpler model to the full model. This BF quantified the evidence for an anticipation effect in the last familiarization trial for each group and measure. We took a BF > 3 as substantial evidence, a BF > 10 as strong evidence in favor of the particular full model, and a BF < 1/3 as substantial evidence, a BF < 1/10 as strong evidence in favor of the simpler model. Table 3 shows the results of each of the Bayesian mixed effects models per age group and dependent measure.
 
 #### First look
 
 ##### Toddlers
 
-Investigating proportion of first looks to the target location for toddlers, we again used a Bayesian mixed effects model to predict whether toddlers' first look was to the target exit based on trial number (1-4), with random effects for lab and participants and random slopes for trial number for each.
-The Bayes factor comparing the full model to the simpler model was estimated to be `r format_bayes_factor(fam_m_comparison_FL_toddlers$bf)`, favoring the full model over the null model. This confirmed that toddlers showed above-chance looking to the target location during the anticipatory window of the last familiarization trial.
-The model also provided support for an effect of trial number on proportion of first looks, with the negative coefficient indicating a decrease in target looks across the familiarization trials.
+Investigating first looks, toddlers showed above-chance looking to the target location during the anticipatory window of the last familiarization trial (*M* = 0.60, *SD* = 0.49, `r format_bayes_factor(fam_m_comparison_FL_toddlers$bf)`). The model also provided support for an effect of trial number on proportion of first looks, with the negative coefficient indicating a decrease in first looks to the target location across the familiarization trials.
 
 ##### Adults
 
-Comparing the Bayesian mixed effects model of adults predicting proportion of first looks based on trial number (1-4), with random effects for lab and participants and random slopes for trial number for each with the simpler model without an intercept, we computed a Bayes factor of `r format_bayes_factor(fam_m_comparison_FL_adults$bf)`, strongly favoring the full model over the null model. Again, this suggested that also adults’ anticipation was higher than chance levels on the last familiarization trial.
-In addition, there was support for an effect of trial number on proportion of first looks, with the positive coefficient indicating an increase in proportion of first target looks across the familiarization trials.
+For adults as well, first looks were above chance levels on the last familiarization trial (*M* = 0.72, *SD* = 0.45, `r format_bayes_factor(fam_m_comparison_FL_adults$bf)`). In addition, there was support for an increase in first looks to the target location across familiarization trials, indicated by the positive coefficient for trial number.
 
 #### Proportion DLS
 
 ##### Toddlers
 
-We used a Bayesian mixed effects models to predict proportional target looking based on trial number (1-4) for toddlers, with random effects for lab and participants and random slopes for trial number for each. The Bayes factor comparing this model to the simpler null model without the intercept was estimated to be `r format_bayes_factor(fam_m_comparison_PTL_toddlers$bf)`, strongly favoring the full model over the null model. See also Table 3 for regression coefficients for the full model. These results suggest a significant effect of trial number on PTL, with the negative coefficient indicating a decrease in PTL across the familiarization trials.
+Toddlers' proportion DLS was also above chance on the last familiarization trial (M = 0.60, SD = 0.39, `r format_bayes_factor(fam_m_comparison_PTL_toddlers$bf)`). Additionally, the negative coefficient of trial number suggested a decrease in proportion DLS across the familiarization trials.
 
 ##### Adults
 
-Next, we used a Bayesian mixed effects model to predict PTL based on trial number (1-4) for adults, again with random effects for lab and participants and random slopes for trial number for each. The Bayes factor for the full model against the null model was `r format_bayes_factor(fam_m_comparison_PTL_adults$bf)`, suggesting strong evidence for the full model. These results suggest a significant effect of trial number on PTL, with the positive coefficient indicating an increase in target looks across the familiarization trials.
+Adults' proportion DLS was also above chance on the last familiarization trial (M = 0.74, SD = 0.35, `r format_bayes_factor(fam_m_comparison_PTL_adults$bf)`); the positive coefficient of trial number indicated an increase in proportion DLS across the familiarization trials.
 
 ### Test Trials.
-We focused our confirmatory analysis on the first test trial (see Exploratory Analysis section for an analysis of both trials). Our primary question of interest was whether AL differs between conditions (knowledge vs. ignorance, coded as -.5/.5) and by age (in months, centered). For child participants, we fitted models with the specification:
+We focused our confirmatory analysis on the first test trial (see Supplemental Materials for an analysis of both trials). Our primary question of interest was whether AL differs between conditions (knowledge vs. ignorance, coded as −0.5/0.5) and, for toddlers, by age (in months, centered) and its interaction with condition. For toddlers, we fitted models with the specification:
 $measure \sim 1 + condition + age + condition:age + (1 + condition + age + condition:age | lab).$
-For adult participants, we fitted models with the specification
+For adult participants, we fitted models with the specification:
 $measure \sim 1 + condition + (1 + condition | lab).$
-Again, we fitted models with a logistic link for first look analyses and with a standard linear link for DLS. 
-	In each case, our key BF was a comparison of this model with a simpler “null” model that did not include the fixed effect of condition but still included other terms. We took a BF > 3 in favor of a particular model as substantial evidence and a BF > 10 in favor of strong evidence. A BF < 1/3 was taken as substantial evidence in favor of the simpler model, and a BF < 1/10 as strong evidence in favor of the simpler model. 
-	For the model of data from toddlers, we additionally were interested in whether the model showed changes in AL with age. We assessed evidence for this by computing BFs related to the comparison with a model that did not include an interaction between age and condition as fixed effects 
+Again, we fitted models with a logistic link for first look analyses and with a standard linear link for proportion DLS. Table 4 shows the statistics for regression coefficients of each full model.
+
+Again, we fitted models with a logistic link for first look analyses and with a standard linear link for proportion DLS. shows the statistics for regression coefficients of each full model.
+The simpler “without-condition” model for toddlers had the specification:
+$$measure \sim 1 + age + condition:age + (1 + condition + age + condition:age | lab).$$ 
+
+The simpler “without-condition” model for adults had the specification:
+$$measure \sim 1 + (1 + condition | lab).$$ 
+
+For the model of data from toddlers, we additionally were interested in whether the model showed condition-specific changes in AL with age. We assessed evidence for this by computing BFs related to the comparison with a model that did not include an interaction between age and condition as fixed effects. The simpler “without-interaction” model had the specification:
 $$measure \sim 1 + condition + age + (1 + condition + age + condition:age | lab).$$ 
-These BFs captured the evidence for age-related changes in the difference in action anticipation between the two conditions. 
-It is important to note that in the case of a null effect, there are two main explanations: (1) toddlers and adults in our study do not distinguish between knowledgeable and ignorant agents when predicting their actions. (2) The method used is not appropriate to reveal knowledge/ignorance understanding. By using Bayesian analyses, we are able to better evaluate the first of these two possibilities: The BF provides a measure of our statistical confidence in the null hypothesis, i.e., no difference between experimental conditions, given the data in ways that standard null hypothesis significance testing does not. In other words, instead of merely concluding that we did not find a difference between conditions, we would be able to find no/anecdotal/moderate/strong/very strong/extreme evidence for the null hypothesis that our participants did not distinguish between knowledgeable and ignorant agents when predicting their actions (Schönbrodt & Wagenmakers, 2018). We therefore consider this analysis an important addition to our overall analysis strategy. Yet, even our Bayesian analyses are not able to rule out the second possibility that participants may well show such knowledge/ignorance understanding with different methods, or that this ability may not be measurable with any methods available at the current time. Addressing this alternative explanation warrants follow up experiments.
+These BFs captured the evidence for age-related changes in the difference in action anticipation between the two conditions. Again, we took a BF > 3 as substantial evidence, a BF > 10 as strong evidence in favor of the particular full model, a BF < 1/3 as substantial evidence, and a BF < 1/10 as strong evidence in favor of the simpler model.
+In addition, we conducted exploratory, non-preregistered analyses to test whether participants anticipated above/below or at chance level in each condition. We fitted the same full models described above but set the respective test condition to the intercept. We computed the BF comparing the full model to a simpler model which included no intercept term. Thus, a BF >3 would speak for an anticipation effect (AL above or below chance level), whereas a BF <1/3 would speak for AL at chance level.
 
 #### First look
 
+Figure 4 depicts mean first looks to target exit during the anticipation window of the familiarization and test phase.
+
 ##### Toddlers
 
-Investigating proportion of first looks for toddlers, we again used a Bayesian mixed effects model to predict target looks based on condition, with random effects for lab. The Bayes factor comparing the full model to the simpler model was estimated to be `r format_bayes_factor(test_m_comparison_FL_toddlers$bf)`, providing only anecdotal evidence in favor of the full model over the null model.
+In toddlers, first looks to the target were descriptively more frequent in the ignorance condition (147 out of 214 first looks to target exit, M = 0.69, SD = 0.46) than in the knowledge condition (127 out of 224 first looks to target exit, M = 0.57, SD = 0.50). However, the Bayes factor provided only anecdotal evidence for an effect of condition (BF = `r format_bayes_factor(test_m_comparison_FL_toddlers$bf)`).
 
-Again, we examined whether age influenced the difference in action anticipation between knowledge and ignorance trials. To do this, we compared the full model, which included an interaction between age and condition, with a simpler model without this interaction. The computed Bayes factor, `r format_bayes_factor(test_m_comparison_FL_toddlers_interaction$bf)`,  extremely supports the simpler model, suggesting that the interaction term does not substantially improve the model’s fit. This implies that age does not appear to significantly affect the difference in action anticipation between the two trial types.
+An exploratory test of above-chance looking in the knowledge condition was inconclusive as it provided only anecdotal evidence for AL at chance level (BF = 0.4). Therefore, we cannot ­conclude whether toddlers' first looks in the knowledge condition differ from chance or not. In the ignorance condition, toddlers' first looks were significantly above chance (BF > 1,000).
+
+Additionally, we examined whether age influenced the difference in action anticipation between knowledge and ignorance trials. The computed Bayes factor, BF = `r format_bayes_factor(test_m_comparison_FL_toddlers_interaction$bf)`, provides anecdotal support for the simpler “without-interaction” model. This implies that age does not appear to significantly affect the difference in action anticipation between the two conditions.
 
 ##### Adults
 
-We compared a Bayesian mixed-effects model predicting the proportion of first looks based on condition, including random effects for lab to a simpler model without the main effect of condition. The analysis yielded a Bayes factor of  `r format_bayes_factor(test_m_comparison_FL_adults$bf)`, providing strong evidence in favor of the full model over the null model. Results indicated that first looks to the target were significantly more frequent in the knowledge condition compared to the ignorance condition.
+Comparing the full model to the simpler “without-condition” model yielded a Bayes factor of BF > `r format_bayes_factor(test_m_comparison_FL_adults$bf)` providing strong evidence for an effect of condition. Adults' first looks to the target were significantly more frequent in the knowledge condition (192 out of 310 first looks to target exit, *M* = 0.62, *SD* = 0.49) compared to the ignorance condition (123 out of 306 first looks to target exit, *M* = 0.40, *SD* = 0.49). Additional exploratory analyses provided strong evidence that adults' first looks were significantly above chance in the knowledge condition (BF = 347.2) and significantly below chance in the ignorance condition (BF = 15.4).
 
 #### Proportion DLS
 
@@ -1240,20 +1249,19 @@ We compared a Bayesian mixed-effects model predicting the proportion of first lo
 include_graphics(here("paper", "Figure_test_timecourse_plot_anticipation_phase.png"), rel_path=FALSE)
 ```
 
-Figure 5 depicts mean proportion of looking to target and distractor during the anticipation window. The timecourse plot displays mean proportional looking for both conditions, knowledge and ignorance, both age cohorts, toddlers and adults, as wells as both test trials, first and second.
+Figure 4 depicts the mean proportion of DLS during the anticipation window of the familiarization and test phase. The time course plot (see Figure 5) displays the mean proportion of looking at the target and distractor for both conditions, knowledge and ignorance, both age cohorts, toddlers and adults, as well as both test trials, first and second. Figure 6 depicts the proportion DLS by lab for the first test trial in the ignorance and knowledge condition for toddlers and adults (for a forest plot depicting the magnitude of the condition effect for the proportion DLS across labs, see Figure S8). 
 
 ##### Toddlers
 ```{r t-test against chance, warning=FALSE}
 toddlers_knowledge_chance <- filter(summary_test_aoi_overall, age_cohort == "toddlers", condition == "knowledge")
 ```
 
-As first model, we used a Bayesian mixed effects models to predict toddlers' PTL based on condition, age, and the interaction of condition and age, while accounting for variability across labs. The Bayes factor comparing this model to the simpler null model without the interaction of condition was estimated to be `r format_bayes_factor(test_m_comparison_PTL_toddlers$bf)`, favoring the full model over the null model. Table 4 shows the statistics for regression coefficients of the full model. These results suggest a significant effect of condition on PTL, with the positive coefficient indicating higher PTL for ignorance trials compared to knowledge trials. An exploratory test of above-chance looking in the knowledge condition, however, revealed that toddlers looked significantly above chance to the target, *t*(`r toddlers_knowledge_chance$df`) = `r round(toddlers_knowledge_chance$tval, 2)`, *p* = `r sprintf("%.3f", toddlers_knowledge_chance$p.value)`.
-
-Additionally, we assessed whether toddlers' AL changed with age. Comparing our full model, which included an interaction between age and condition, with a simpler model without this interaction yielded a Bayes factor, `r format_bayes_factor(test_m_comparison_PTL_toddlers_interaction$bf)`, providing only anecdotal evidence supporting the simpler model. This result suggests that the interaction between age and condition might not be a necessary predictor, as it doesn’t provide substantial additional explanatory power. Hence, our results do not provide sufficient evidence to determine whether age-related changes in AL are consistent across conditions or differ between them.
+Comparing the full model to the simpler “without-condition” model suggested a significant effect of condition on proportion DLS (BF = 21.9), with the positive coefficient indicating higher proportion DLS for ignorance trials (M = 0.67, SD = 0.36) compared to knowledge trials (M = 0.56, SD = 0.37) in toddlers. An exploratory test of above-chance looking in the knowledge condition was again inconclusive, with an estimated Bayes factor, `r format_bayes_factor(test_m_comparison_PTL_toddlers$bf)`, providing only anecdotal evidence that toddlers' proportion DLS differed from chance. In the ignorance condition, toddlers' proportion DLS was significantly above chance (BF > 1,000).
+Again, we assessed whether toddlers' age-related changes in anticipation differed between conditions. Comparing our full model to the simpler “without-interaction” model yielded a Bayes factor, `r format_bayes_factor(test_m_comparison_PTL_toddlers_interaction$bf)`, providing substantial evidence supporting the simpler model. Hence, our results suggest that there are no changes in the conditions across age.
 
 ##### Adults
 
-Next, we used a Bayesian mixed effects model to predict PTL based on condition for adults, again with random effects for lab. The Bayes factor comparing this model to the simpler null model without the main effect of condition was estimated to be `r format_bayes_factor(test_m_comparison_PTL_adults$bf)`, strongly favoring the full model over the null model. These results suggest a significant main effect of condition on PTL, with the negative coefficient indicating a higher number of target looks for knowledge than for ignorance trials.
+Comparing the full model to the simpler “without-condition” model suggested a significant main effect of condition on proportion DLS (`r format_bayes_factor(test_m_comparison_PTL_adults$bf)`). The negative coefficient indicated a higher number of target looks for knowledge (*M* = 0.59, *SD* = 0.39) than for ignorance trials (*M* = 0.37, *SD* = 0.34). Additional exploratory analyses provided strong evidence that adults' proportion DLS was significantly above chance in the knowledge condition (BF = 172.3) and significantly below chance in the ignorance condition (BF > 1,000).
 
 ## Exploratory Analyses
 
